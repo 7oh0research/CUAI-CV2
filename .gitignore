@@ -1,5 +1,7 @@
 .venv/
-.hf_cache/
-results/
-logs_*.txt
 __pycache__/
+*.tar.gz
+*.zip
+*.log
+results/*/raw/
+EOF
